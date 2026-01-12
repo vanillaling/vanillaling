@@ -1,16 +1,13 @@
-## Hi there 👋
+hello, i am laine and i am an *ancient medieval wizard who loves ponytown* please believe me
 
-<!--
-**vanillaling/vanillaling** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i use they pronouns ONLY
 
-Here are some ideas to get you started:
+i usually just sit around, but i love when people come up and talk! ESPECIALLY if you also love *cookie run or fear & hunger*. if i'm away dont be shy to sit next to me or whisper until im back!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+i love and selfship with shadow milk...sorry (i wont be weird if you have a shilk pony tho or if you also like him a lot i promise)
+
+please dni if you are under 18 (im 22) or proship! i dont yell at people online over shipping drama i would just prefer you dont interact if that is what you like
+
+i was too lazy to make this super aesthetic sorry :p
+
+![gif](https://media.tenor.com/MMaWB6i6w-0AAAAM/crk-cookie-run.gif)
